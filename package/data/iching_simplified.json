@@ -1,0 +1,1602 @@
+[
+  {
+    "hex": 1,
+    "binary": 111111,
+    "chinese": "乾",
+    "pinyin": "qián",
+    "english": "Initiating",
+    "judgment": "元亨，利贞。",
+    "judgment_en": "THE CREATIVE works sublime success, Furthering through perseverance.",
+    "lines": {
+      "1": "潜龙，勿用。",
+      "2": "见龙在田，利见大人。",
+      "3": "君子终日乾乾，夕惕若，厉，无咎。",
+      "4": "或跃在渊，无咎。",
+      "5": "飞龙在天，利见大人。",
+      "6": "亢龙有悔。"
+    },
+    "lines_en": {
+      "1": "Hidden dragon. Do not act.",
+      "2": "Dragon appearing in the field.\nIt furthers one to see the great man.",
+      "3": "All day long the superior man is creatively active.\nAt nightfall his mind is still beset with cares.\nDanger. No blame.",
+      "4": "Wavering flight over the depths.\nNo blame.",
+      "5": "Flying dragon in the heavens.\nIt furthers one to see the great man.",
+      "6": "Arrogant dragon will have cause to repent."
+    }
+  },
+  {
+    "hex": 2,
+    "binary": "000000",
+    "chinese": "坤",
+    "pinyin": "kūn",
+    "english": "Responding",
+    "judgment": "元亨，利牝马之贞。君子有攸往，先迷后得主，利西南得朋，东北丧朋。安贞，吉。",
+    "judgment_en": "THE RECEPTIVE brings about sublime success,\nFurthering through the perseverance of a mare.\nIf the superior man undertakes something and tries to lead,\nHe goes astray;\nBut if he follows, he finds guidance.\nIt is favorable to find friends in the west and south,\nTo forego friends in the east and north.\nQuiet perseverance brings good fortune.",
+    "lines": {
+      "1": "履霜，坚冰至。",
+      "2": "直，方，大，不习无不利。",
+      "3": "含章可贞。或从王事，无成有终。",
+      "4": "括囊；无咎，无誉。",
+      "5": "黄裳，元吉。",
+      "6": "龙战于野，其血玄黄。"
+    },
+    "lines_en": {
+      "1": "When there is hoarfrost underfoot,\nSolid ice is not far off.",
+      "2": "Straight, square, great.\nWithout purpose,\nYet nothing remains unfurthered.",
+      "3": "Hidden lines.\nOne is able to remain persevering.\nIf by chance you are in the service of a king,\nSeek not works, but bring to completion.",
+      "4": "A tied-up sack. No blame, no praise.",
+      "5": "A yellow lower garment brings supreme good fortune.",
+      "6": "Dragons fight in the meadow.\nTheir blood is black and yellow."
+    }
+  },
+  {
+    "hex": 3,
+    "binary": "010001",
+    "chinese": "屯",
+    "pinyin": "zhūn",
+    "english": "Beginning",
+    "judgment": "亨。匪我求童蒙，童蒙求我。初筮告，再三渎，渎则不告。利贞。",
+    "judgment_en": "DIFFICULTY AT THE BEGINNING works supreme success,\nFurthering through perseverance.\nNothing should be undertaken.\nIt furthers one to appoint helpers.",
+    "lines": {
+      "1": "发蒙，利用刑人，用说桎梏，以往吝。",
+      "2": "包蒙吉；纳妇吉；子克家。",
+      "3": "勿用取女；见金夫，不有躬，无攸利。",
+      "4": "困蒙，吝。",
+      "5": "童蒙，吉。",
+      "6": "击蒙；不利为寇，利御寇。"
+    },
+    "lines_en": {
+      "1": "Hesitation and hindrance.\nIt furthers one to remain persevering.\nIt furthers one to appoint helpers.",
+      "2": "Difficulties pile up.\nHorse and wagon part.\nHe is not a robber;\nHe wants to woo when the time comes.\nThe maiden is chaste,\nShe does not pledge herself.\nTen years--then she pledges herself.",
+      "3": "Whoever hunts deer without the forester\nOnly loses his way in the forest.\nThe superior man understands the signs of the time\nAnd prefers to desist.\nTo go on brings humiliation.",
+      "4": "Horse and wagon part.\nStrive for union.\nTo go brings good fortune.\nEverything acts to further.",
+      "5": "Difficulties in blessing.\nA little perseverance brings good fortune.\nGreat perseverance brings misfortune.",
+      "6": "Horse and wagon part.\nBloody tears flow."
+    }
+  },
+  {
+    "hex": 4,
+    "binary": 100010,
+    "chinese": "蒙",
+    "pinyin": "méng",
+    "english": "Childhood",
+    "judgment": "元亨，利贞，勿用有攸往，利建侯。",
+    "judgment_en": "YOUTHFUL FOLLY has success.\nIt is not I who seek the young fool;\nThe young fool seeks me.\nAt the first oracle I inform him.\nIf he asks two or three times, it is importunity.\nIf he importunes, I give him no information.\nPerseverance furthers.",
+    "lines": {
+      "1": "磐桓；利居贞，利建侯。",
+      "2": "屯如邅如，乘马班如。匪寇婚媾，女子贞不字，十年乃字。",
+      "3": "即鹿无虞，惟入于林中，君子几不如舍，往吝。",
+      "4": "乘马班如，求婚媾，往吉，无不利。",
+      "5": "屯其膏，小贞吉，大贞凶。",
+      "6": "乘马班如，泣血涟如。"
+    },
+    "lines_en": {
+      "1": "To make a fool develop\nIt furthers one to apply discipline.\nThe fetters should be removed.\nTo go on in this way bring humiliation.",
+      "2": "To bear with fools in kindliness brings good fortune.\nTo know how to take women\nBrings good fortune.\nThe son is capable of taking charge of the household.",
+      "3": "Take not a maiden who. When she sees a man of bronze,\nLoses possession of herself.\nNothing furthers.",
+      "4": "Entangled folly bring humiliation.",
+      "5": "Childlike folly brings good fortune.",
+      "6": "In punishing folly\nIt does not further one\nTo commit transgressions.\nThe only thing that furthers\nIs to prevent transgressions."
+    }
+  },
+  {
+    "hex": 5,
+    "binary": "010111",
+    "chinese": "需",
+    "pinyin": "xū",
+    "english": "Needing",
+    "judgment": "有孚，窒。惕中吉。终凶。利见大人，不利涉大川。",
+    "judgment_en": "WAITING. If you are sincere,\nYou have light and success.\nPerseverance brings good fortune.\nIt furthers one to cross the great water.",
+    "lines": {
+      "1": "不永所事，小有言，终吉。",
+      "2": "不克讼，归而逋，其邑人三百户，无眚。",
+      "3": "食旧德，贞厉，终吉，或从王事，无成。",
+      "4": "不克讼，复即命渝，安贞吉。",
+      "5": "讼元吉。",
+      "6": "或锡之鞶带，终朝三褫之。"
+    },
+    "lines_en": {
+      "1": "Waiting in the meadow.\nIT furthers one to abide in what endures.\nNo blame.",
+      "2": "Waiting on the sand.\nThere is some gossip.\nThe end brings good fortune.",
+      "3": "Waiting in the mud\nBrings about the arrival of the enemy.",
+      "4": "Waiting in blood.\nGet out of the pit.",
+      "5": "Waiting at meat and drink.\nPerseverance brings good fortune.",
+      "6": "One falls into the pit.\nThree uninvited guests arrive.\nHonor them, and in the end there will be good fortune."
+    }
+  },
+  {
+    "hex": 6,
+    "binary": 111010,
+    "chinese": "訟",
+    "pinyin": "sòng",
+    "english": "Contention",
+    "judgment": "有孚，光亨，贞吉。利涉大川。",
+    "judgment_en": "CONFLICT. You are sincere\nAnd are being obstructed.\nA cautious halt halfway brings good fortune.\nGoing through to the end brings misfortune.\nIt furthers one to see the great man.\nIt does not further one to cross the great water.",
+    "lines": {
+      "1": "需于郊。利用恒，无咎。",
+      "2": "需于沙。小有言，终吉。",
+      "3": "需于泥，致寇至。",
+      "4": "需于血，出自穴。",
+      "5": "需于酒食，贞吉。",
+      "6": "入于穴，有不速之客三人来，敬之终吉。"
+    },
+    "lines_en": {
+      "1": "If one does not perpetuate the affair,\nThere is a little gossip.\nIn the end, good fortune comes.",
+      "2": "One cannot engage in conflict;\nOne returns home, gives way.\nThe people of his town,\nThree hundred households,\nRemain free of guilt.",
+      "3": "To nourish oneself on ancient virtue induces perseverance.\nDanger. In the end, good fortune comes.\nIf by chance you are in the service of a king,\nSeek not works.",
+      "4": "One cannot engage in conflict.\nOne turns back and submits to fate,\nChanges one's attitude,\nAnd finds peace in perseverance.\nGood fortune.",
+      "5": "To contend before him\nBrings supreme good fortune.",
+      "6": "Even if by chance a leather belt is bestowed on one,'\nBy the end of a morning\nIt will have been snatched away three times."
+    }
+  },
+  {
+    "hex": 7,
+    "binary": "000010",
+    "chinese": "師",
+    "pinyin": "shī",
+    "english": "Multitude",
+    "judgment": "吉。原筮元永贞，无咎。不宁方来，后夫凶。",
+    "judgment_en": "THE ARMY. The army needs perseverance\nAnd a strong man.\nGood fortune without blame.\n\nAn army is a mass that needs organization in order to become a fighting force.",
+    "lines": {
+      "1": "有孚，比之，无咎。有孚盈缶，终来有它吉。",
+      "2": "比之自内，贞吉。",
+      "3": "比之匪人。",
+      "4": "外比之，贞吉。",
+      "5": "显比，王用三驱，失前禽。邑人不诫，吉。",
+      "6": "比之无首，凶。"
+    },
+    "lines_en": {
+      "1": "An army must set forth in proper order.\nIf the order is not good, misfortune threatens.",
+      "2": "In the midst of the army.\nGood fortune. No blame.\nThe king bestows a triple decoration.",
+      "3": "Perchance the army carries corpses in the wagon.\nMisfortune.",
+      "4": "The army retreats. No blame.",
+      "5": "There is game in the field.\nIt furthers one to catch it.\nWithout blame.\nLet the eldest lead the army.\nThe younger transports corpses;\nThen perseverance brings misfortune.",
+      "6": "The great prince issues commands,\nFounds states, vests families with fiefs.\nInferior people should not be employed."
+    }
+  },
+  {
+    "hex": 8,
+    "binary": "010000",
+    "chinese": "比",
+    "pinyin": "bǐ",
+    "english": "Union",
+    "judgment": "贞，丈人，吉无咎。",
+    "judgment_en": "HOLDING TOGETHER brings good fortune.\nInquire of the oracle once again\nWhether you possess sublimity, constancy, and perseverance;\nThen there is no blame.\n\nThose who are uncertain gradually join.\nWhoever come too late\nMeets with misfortune.",
+    "lines": {
+      "1": "师出以律，否臧凶。",
+      "2": "在师中吉，无咎，王三锡命。",
+      "3": "师或舆尸，凶。",
+      "4": "师左次，无咎。",
+      "5": "田有禽，利执言，无咎。长子帅师，弟子舆尸，贞凶。",
+      "6": "大君有命，开国承家，小人勿用。"
+    },
+    "lines_en": {
+      "1": "Hold to him in truth and loyalty;\nThis is without blame.\nTruth, like a full earthen bowl\"\nThus in the end\nGood fortune comes from without.",
+      "2": "Hold to him inwardly.\nPerseverance brings good fortune.",
+      "3": "You hold together with the wrong people.",
+      "4": "Hold to him outwardly also.\nPerseverance brings good fortune.",
+      "5": "Manifestation of holding together.\nIn the hunt the king uses beaters on three sides only\nAnd forgoes game that runs off in front.\nThe citizens need no warning.\nGood fortune.",
+      "6": "He finds no head for holding together.\nMisfortune."
+    }
+  },
+  {
+    "hex": 9,
+    "binary": 110111,
+    "chinese": "小畜",
+    "pinyin": "xiǎochù",
+    "english": "Little Accumulation",
+    "judgment": "履虎尾，不咥人，亨。",
+    "judgment_en": "THE TAMING POWER OF THE SMALL\nHas success.\nDense clouds, no rain from our western region.",
+    "lines": {
+      "1": "素履，往无咎。",
+      "2": "履道坦坦，幽人贞吉。",
+      "3": "眇能视，跛能履，履虎尾，咥人，凶。武人为于大君。",
+      "4": "履虎尾，诉诉，终吉。",
+      "5": "夬履，贞厉。",
+      "6": "视履考祥，其旋元吉。"
+    },
+    "lines_en": {
+      "1": "Return to the way.\nHow could there be blame in this?\nGood fortune.",
+      "2": "He allows himself to be drawn into returning.\nGood fortune.",
+      "3": "The spokes burst out of the wagon wheels.\nMan and wife roll their eyes.",
+      "4": "If you are sincere, blood vanishes and fear gives way.\nNo blame.",
+      "5": "If you are sincere and loyally attached,\nYou are rich in your neighbor.",
+      "6": "The rain comes, there is rest.\nThis is due to the lasting effect of character.\nPerseverance brings the woman into danger.\nThe moon is nearly full.\nIf the superior man persists,\nMisfortune comes."
+    }
+  },
+  {
+    "hex": 10,
+    "binary": 111011,
+    "chinese": "履",
+    "pinyin": "lǚ",
+    "english": "Fulfillment",
+    "judgment": "亨。密云不雨，自我西郊。",
+    "judgment_en": "TREADING. Treading upon the tail of the tiger.\nIt does not bite the man. Success.",
+    "lines": {
+      "1": "复自道，何其咎，吉。",
+      "2": "牵复，吉。",
+      "3": "舆说辐，夫妻反目。",
+      "4": "有孚，血去惕出，无咎。",
+      "5": "有孚挛如，富以其邻。",
+      "6": "既雨既处，尚德载，妇贞厉。月几望，君子征凶。"
+    },
+    "lines_en": {
+      "1": "Simple conduct. Progress without blame.",
+      "2": "Treading a smooth, level course.\nThe perseverance of a dark man\nBrings good fortune.",
+      "3": "A one-eyed man is able to see,\nA lame man is able to tread.\nHe treads on the tail of the tiger.",
+      "4": "He treads on the tail of the tiger.\nCaution and circumspection\nLead ultimately to good fortune.",
+      "5": "Resolute conduct.\nPerseverance with awareness of danger.",
+      "6": "Look to your conduct and weigh the favorable signs.\nWhen everything is fulfilled, supreme good fortune comes."
+    }
+  },
+  {
+    "hex": 11,
+    "binary": "000111",
+    "chinese": "泰",
+    "pinyin": "tài",
+    "english": "Advance",
+    "judgment": "否之匪人，不利君子贞，大往小来。",
+    "judgment_en": "PEACE. The small departs,\nThe great approaches.\nGood fortune. Success.",
+    "lines": {
+      "1": "拔茅茹，以其汇，贞吉亨。",
+      "2": "包承。小人吉，大人否，亨。",
+      "3": "包羞。",
+      "4": "有命，无咎，畴离祉。",
+      "5": "休否，大人吉。其亡其亡，系于苞桑。",
+      "6": "倾否，先否后喜。"
+    },
+    "lines_en": {
+      "1": "When ribbon grass is pulled up, the sod comes with it.\nEach according to his kind.\nUndertakings bring good fortune.",
+      "2": "Bearing with the uncultured in gentleness,\nFording the river with resolution,\nNot neglecting what is distant,\nNot regarding one's companions:",
+      "3": "No plain not followed by a slope.\nNo going not followed by a return.\nHe who remains persevering in danger\nIs without blame.\nDo not complain about this truth;\nEnjoy the good fortune you still possess.",
+      "4": "He flutters down, not boasting of his wealth,\nTogether with his neighbor,\nGuileless and sincere.",
+      "5": "The sovereign I\nGives his daughter in marriage.\nAnd supreme good fortune.",
+      "6": "The wall falls back into the moat.\nUse no army now.\nMake your commands known within your own town.\nPerseverance brings humiliation."
+    }
+  },
+  {
+    "hex": 12,
+    "binary": 111000,
+    "chinese": "否",
+    "pinyin": "pǐ",
+    "english": "Hindrance",
+    "judgment": "小往大来，吉亨。",
+    "judgment_en": "STANDSTILL. Evil people do not further\nThe perseverance of the superior man.\nThe great departs; the small approaches.",
+    "lines": {
+      "1": "拔茅茹，以其汇，征吉。",
+      "2": "包荒，用冯河，不遐遗，朋亡，得尚于中行。",
+      "3": "无平不陂，无往不复，艰贞无咎。勿恤其孚，于食有福。",
+      "4": "翩翩，不富，以其邻，不戒以孚。",
+      "5": "帝乙归妹，以祉元吉。",
+      "6": "城复于隍，勿用师。自邑告命，贞吝。"
+    },
+    "lines_en": {
+      "1": "When ribbon grass is pulled up, the sod comes with it.\nEach according to his kind.\nPerseverance brings good fortune and success.",
+      "2": "They bear and endure;\nThis means good fortune for inferior people.\nThe standstill serves to help the great man to attain success.",
+      "3": "They bear shame.",
+      "4": "He who acts at the command of the highest\nRemains without blame.\nThose of like mind partake of the blessing.",
+      "5": "Standstill is giving way.\nGood fortune for the great man.\n\"What if it should fail, what if it should fail?\"\nIn this way he ties it to a cluster of mulberry shoots.",
+      "6": "The standstill comes to an end.\nFirst standstill, then good fortune."
+    }
+  },
+  {
+    "hex": 13,
+    "binary": 111101,
+    "chinese": "同人",
+    "pinyin": "tóngrén",
+    "english": "Seeking Harmony",
+    "judgment": "元亨。",
+    "judgment_en": "FELLOWSHIP WITH MEN in the open.\n\nSuccess.\nIt furthers one to cross the great water.\nThe perseverance of the superior man furthers.",
+    "lines": {
+      "1": "无交害，匪咎，艰则无咎。",
+      "2": "大车以载，有攸往，无咎。",
+      "3": "公用亨于天子，小人弗克。",
+      "4": "匪其彭，无咎。",
+      "5": "厥孚交如，威如；吉。",
+      "6": "自天佑之，吉无不利。"
+    },
+    "lines_en": {
+      "1": "Fellowship with men at the gate.\nNo blame.",
+      "2": "Fellowship with men in the clan.\nHumiliation.",
+      "3": "He hides weapons in the thicket;\nHe climbs the high hill in front of it.\nFor three years he does not rise up.",
+      "4": "He climbs up on his wall; he cannot attack.\nGood fortune.",
+      "5": "Men bound in fellowship first weep and lament,\nBut afterward they laugh.\nAfter great struggles they succeed in meeting.",
+      "6": "Fellowship with men in the meadow.\nNo remorse."
+    }
+  },
+  {
+    "hex": 14,
+    "binary": 101111,
+    "chinese": "大有",
+    "pinyin": "dàyǒu",
+    "english": "Great Harvest",
+    "judgment": "同人于野，亨。利涉大川，利君子贞。",
+    "judgment_en": "POSSESSION IN GREAT MEASURE.\n\nSupreme success.",
+    "lines": {
+      "1": "同人于门，无咎。",
+      "2": "同人于宗，吝。",
+      "3": "伏戎于莽，升其高陵，三岁不兴。",
+      "4": "乘其墉，弗克攻，吉。",
+      "5": "同人，先号啕而后笑。大师克相遇。",
+      "6": "同人于郊，无悔。"
+    },
+    "lines_en": {
+      "1": "No relationship with what is harmful;\nThere is no blame in this.\nIf one remains conscious of difficulty,\nOne remains without blame.",
+      "2": "A big wagon for loading.\nOne may undertake something.\nNo blame.",
+      "3": "A prince offers it to the Son of Heaven.\nA petty man cannot do this.",
+      "4": "He makes a difference\nBetween himself and his neighbor.\nNo blame.",
+      "5": "He whose truth is accessible, yet dignified,\nHas good fortune.",
+      "6": "He is blessed by heaven.\nGood fortune.\nNothing that does not further."
+    }
+  },
+  {
+    "hex": 15,
+    "binary": "000100",
+    "chinese": "謙",
+    "pinyin": "qiān",
+    "english": "Humbleness",
+    "judgment": "利建侯，行师。",
+    "judgment_en": "MODESTY creates success.\n\n. The superior man carries things through.",
+    "lines": {
+      "1": "鸣豫，凶。",
+      "2": "介于石，不终日，贞吉。",
+      "3": "盱豫，悔。迟有悔。",
+      "4": "由豫，大有得。勿疑。朋盍簪。",
+      "5": "贞疾，恒不死。",
+      "6": "冥豫，成有渝，无咎。"
+    },
+    "lines_en": {
+      "1": "A superior man modest about his modesty\nMay cross the great water.\nGood fortune.",
+      "2": "Modesty that comes to expression. Perseverance brings good fortune.",
+      "3": "A superior man of modesty and merit\nCarries things to conclusion.\nGood fortune.",
+      "4": "Nothing that would not further modesty\nIn movement.",
+      "5": "No boasting of wealth before one's neighbor.\nIt is favorable to attack with force.\nNothing that would not further.",
+      "6": "Modesty that comes to expression.\nIt is favorable to set armies marching\nTo chastise one's own city and one's country."
+    }
+  },
+  {
+    "hex": 16,
+    "binary": "001000",
+    "chinese": "豫",
+    "pinyin": "yù",
+    "english": "Delight",
+    "judgment": "亨，君子有终。",
+    "judgment_en": "ENTHUSIASM. It furthers one to install helpers\nAnd to set armies marching.",
+    "lines": {
+      "1": "谦谦君子，用涉大川，吉。",
+      "2": "鸣谦，贞吉。",
+      "3": "劳谦，君子有终，吉。",
+      "4": "无不利，撝谦。",
+      "5": "不富，以其邻，利用侵伐，无不利。",
+      "6": "鸣谦，利用行师，征邑国。"
+    },
+    "lines_en": {
+      "1": "Enthusiasm that expresses itself\nBrings misfortune.",
+      "2": "Firm as a rock. Not a whole day.\nPerseverance brings good fortune.",
+      "3": "Enthusiasm that looks upward creates remorse.\nHesitation brings remorse.",
+      "4": "The source of enthusiasm.\nHe achieves great things.\nDoubt not.\nYou gather friends around you\nAs a hair clasp gathers the hair.",
+      "5": "Persistently ill, and still does not die.",
+      "6": "Deluded enthusiasm.\nBut if after completion one changes,\nThere is no blame."
+    }
+  },
+  {
+    "hex": 17,
+    "binary": "011001",
+    "chinese": "隨",
+    "pinyin": "suí",
+    "english": "Following",
+    "judgment": "元亨，利涉大川。先甲三日，后甲三日。",
+    "judgment_en": "FOLLOWING has supreme success.\nPerseverance furthers. No blame.",
+    "lines": {
+      "1": "干父之蛊，有子，考无咎，厉终吉。",
+      "2": "干母之蛊，不可贞。",
+      "3": "干父之蛊，小有悔，无大咎。",
+      "4": "裕父之蛊，往见吝。",
+      "5": "干父之蛊，用誉。",
+      "6": "不事王侯，高尚其事。"
+    },
+    "lines_en": {
+      "1": "The standard is changing.\nPerseverance brings good fortune.\nTo go out of the door in company\nProduces deeds.",
+      "2": "If one clings to the little boy,\nOne loses the strong man.",
+      "3": "If one clings to the strong man,\nOne loses the little boy.",
+      "4": "Following creates success.\nPerseverance brings misfortune.\nTo go one's way with sincerity brings clarity.\nHow could there be blame in this?",
+      "5": "Sincere in the good. Good fortune.",
+      "6": "He meets with firm allegiance\nAnd is still further bound.\nThe king introduces him\nTo the Western Mountain."
+    }
+  },
+  {
+    "hex": 18,
+    "binary": 100110,
+    "chinese": "蠱",
+    "pinyin": "gǔ",
+    "english": "Remedying",
+    "judgment": "元亨利贞，无咎。",
+    "judgment_en": "WORK ON WHAT HAS BEEN SPOILED\nHas supreme success.\nIt furthers one to cross the great water.\nBefore the starting point, three days.\nAfter the starting point, three days.",
+    "lines": {
+      "1": "官有渝，贞吉。出门交有功。",
+      "2": "系小子，失丈夫。",
+      "3": "系丈夫，失小子。随有求得，利居贞。",
+      "4": "随有获，贞凶。有孚在道，以明，何咎。",
+      "5": "孚于嘉，吉。",
+      "6": "拘系之，乃从维之。王用亨于西山。"
+    },
+    "lines_en": {
+      "1": "Setting right what has been spoiled by the father.\nIf there is a son,\nNo blame rests upon the departed father.\nDanger. In the end good fortune.",
+      "2": "Setting right what has been spoiled by the mother.\nOne must not be too persevering.",
+      "3": "Setting right what has been spoiled by the father.\nThere will be a little remorse. No great blame.",
+      "4": "Tolerating what has been spoiled by the father.\nIn continuing one sees humiliation.",
+      "5": "Setting right what has been spoiled by the father.\nOne meets with praise.",
+      "6": "He does not serve kings and princes,\nSets himself higher goals."
+    }
+  },
+  {
+    "hex": 19,
+    "binary": "000011",
+    "chinese": "臨",
+    "pinyin": "lín",
+    "english": "Approaching",
+    "judgment": "盥而不荐，有孚顒若。",
+    "judgment_en": "APPROACH has supreme success.\nPerseverance furthers.\nWhen the eighth month comes,\n\n. There will be misfortune.",
+    "lines": {
+      "1": "童观，小人无咎，君子吝。",
+      "2": "闚观，利女贞。",
+      "3": "观我生，进退。",
+      "4": "观国之光，利用宾于王。",
+      "5": "观我生，君子无咎。",
+      "6": "观其生，君子无咎。"
+    },
+    "lines_en": {
+      "1": "Joint approach.\nPerseverance brings good fortune.",
+      "2": "Joint approach.\nGood fortune.\nEverything furthers.",
+      "3": "Comfortable approach.\nNothing that would further.\nIf one is induced to grieve over it,\nOne becomes free of blame.",
+      "4": "Complete approach.\nNo blame.",
+      "5": "Wise approach.\nThis is right for a great prince.\nGood fortune.",
+      "6": "Great hearted approach.\nGood-hearted approach.\nGood fortune. No blame."
+    }
+  },
+  {
+    "hex": 20,
+    "binary": 110000,
+    "chinese": "觀",
+    "pinyin": "guān",
+    "english": "Watching",
+    "judgment": "元，亨，利，贞。至于八月有凶。",
+    "judgment_en": "CONTEMPLATION. The ablution has been made,\nBut not yet the offering.\nFull of trust they look up to him.",
+    "lines": {
+      "1": "咸临，贞吉。",
+      "2": "咸临，吉无不利。",
+      "3": "甘临，无攸利。既忧之，无咎。",
+      "4": "至临，无咎。",
+      "5": "知临，大君之宜，吉。",
+      "6": "敦临，吉无咎。"
+    },
+    "lines_en": {
+      "1": "Boy like contemplation.\nFor an inferior man, no blame.\nFor a superior man, humiliation.",
+      "2": "Contemplation through the crack of the door.\nFurthering for the perseverance of a woman.",
+      "3": "Contemplation of my life\nDecides the choice\nBetween advance and retreat.",
+      "4": "Contemplation of the light of the kingdom.\nIt furthers one to exert influence as the guest of a king.",
+      "5": "Contemplation of my life.\nThe superior man is without blame.",
+      "6": "Contemplation of his life.\nThe superior man is without blame."
+    }
+  },
+  {
+    "hex": 21,
+    "binary": 101001,
+    "chinese": "噬嗑",
+    "pinyin": "shìkè",
+    "english": "Eradicating",
+    "judgment": "亨。小利有攸往。",
+    "judgment_en": "BITING THROUGH has success.\nIt is favorable to let justice be administered.",
+    "lines": {
+      "1": "贲其趾，舍车而徒。",
+      "2": "贲其须。",
+      "3": "贲如濡如，永贞吉。",
+      "4": "贲如皤如，白马翰如，匪寇婚媾。",
+      "5": "贲于丘园，束帛戋戋，吝，终吉。",
+      "6": "白贲，无咎。"
+    },
+    "lines_en": {
+      "1": "His feet are fastened in the stocks,\nSo that his toes disappear.\nNo blame.",
+      "2": "Bites through tender meat,\nSo that his nose disappears.\nNo blame.",
+      "3": "Bites on old dried meat\nAnd strikes on something poisonous.\nSlight humiliation. No blame.",
+      "4": "Bites on dried gristly meat.\nReceives metal arrows.\nIt furthers one to be mindful of difficulties\nAnd to be persevering.\nGood fortune.",
+      "5": "Bites on dried lean meat.\nReceives yellow gold.\nPerseveringly aware of danger.",
+      "6": "His neck is fastened in the wooden cangue,\nSo that his ears disappear.\nMisfortune."
+    }
+  },
+  {
+    "hex": 22,
+    "binary": 100101,
+    "chinese": "賁",
+    "pinyin": "bì",
+    "english": "Adorning",
+    "judgment": "亨。利用狱。",
+    "judgment_en": "GRACE has success.\nIn small matters\nIt is favorable to undertake something.",
+    "lines": {
+      "1": "屦校灭趾，无咎。",
+      "2": "噬肤灭鼻，无咎。",
+      "3": "噬腊肉，遇毒；小吝，无咎。",
+      "4": "噬乾胏，得金矢，利艰贞，吉。",
+      "5": "噬乾肉，得黄金，贞厉，无咎。",
+      "6": "何校灭耳，凶。"
+    },
+    "lines_en": {
+      "1": "He lends grace to his toes, leaves the carriage, and walks.",
+      "2": "Lends grace to the beard on his chin.",
+      "3": "Graceful and moist.\nConstant perseverance brings good fortune.",
+      "4": "Grace or simplicity?\nA white horse comes as if on wings.\nHe is not a robber,\nHe will woo at the right time.",
+      "5": "Grace in the hills and gardens.\nThe roll of silk is meager and small.\nHumiliation, but in the end good fortune.",
+      "6": "Simple grace. No blame."
+    }
+  },
+  {
+    "hex": 23,
+    "binary": 100000,
+    "chinese": "剝",
+    "pinyin": "bō",
+    "english": "Falling Away",
+    "judgment": "亨。出入无疾，朋来无咎。反复其道，七日来复，利有攸往。",
+    "judgment_en": "SPLITTING APART. IT does not further one\nTo go anywhere.",
+    "lines": {
+      "1": "不远复，无祗悔，元吉。",
+      "2": "休复，吉。",
+      "3": "频复，厉无咎。",
+      "4": "中行独复。",
+      "5": "敦复，无悔。",
+      "6": "迷复，凶，有灾眚。用行师，终有大败，以其国君，凶；至于十年，不克征。"
+    },
+    "lines_en": {
+      "1": "The leg of the bed is split.\nThose who persevere are destroyed.\nMisfortune.",
+      "2": "The bed is split at the edge.\nThose who persevere are destroyed.\nMisfortune.",
+      "3": "He splits with them. No blame.",
+      "4": "The bed is split up to the skin.\nMisfortune.",
+      "5": "A shoal of fishes. Favor comes through the court ladies.\nEverything acts to further.",
+      "6": "There is a large fruit still uneaten.\nThe superior man receives a carriage.\nThe house of the inferior man is split apart."
+    }
+  },
+  {
+    "hex": 24,
+    "binary": "000001",
+    "chinese": "復",
+    "pinyin": "fù",
+    "english": "Turning Back",
+    "judgment": "不利有攸往。",
+    "judgment_en": "RETURN. Success.\nGoing out and coming in without error.\nFriends come without blame.\nTo and fro goes the way.\nOn the seventh day comes return.\nIt furthers one to have somewhere to go.",
+    "lines": {
+      "1": "剥床以足，蔑贞凶。",
+      "2": "剥床以辨，蔑贞凶。",
+      "3": "剥之，无咎。",
+      "4": "剥床以肤，凶。",
+      "5": "贯鱼，以宫人宠，无不利。",
+      "6": "硕果不食，君子得舆，小人剥庐。"
+    },
+    "lines_en": {
+      "1": "Return from a short distance.\nNo need for remorse.\nGreat good fortune.",
+      "2": "Quiet return. Good fortune.",
+      "3": "Repeated return. Danger. No blame.",
+      "4": "Walking in the midst of others,\nOne returns alone.",
+      "5": "Noblehearted return. No remorse.",
+      "6": "Missing the return. Misfortune.\nMisfortune from within and without.\nIf armies are set marching in this way,\nOne will in the end suffer a great defeat,\nDisastrous for the ruler of the country.\nFor ten years\nIt will not be possible to attack again."
+    }
+  },
+  {
+    "hex": 25,
+    "binary": 111001,
+    "chinese": "無妄",
+    "pinyin": "wúwàng",
+    "english": "Without Falsehood",
+    "judgment": "利贞，不家食吉，利涉大川。",
+    "judgment_en": "INNOCENCE. Supreme success.\nPerseverance furthers.\nIf someone is not as he should be,\nHe has misfortune,\nAnd it does not further him\nTo undertake anything.",
+    "lines": {
+      "1": "有厉利已。",
+      "2": "舆说輹。",
+      "3": "良马逐，利艰贞。曰闲舆卫，利有攸往。",
+      "4": "童牛之牿，元吉。",
+      "5": "豶豕之牙，吉。",
+      "6": "何天之衢，亨。"
+    },
+    "lines_en": {
+      "1": "Innocent behavior brings good fortune.",
+      "2": "If one does not count on the harvest while plowing,",
+      "3": "Undeserved misfortune.",
+      "4": "He who can be persevering\nRemains without blame.",
+      "5": "Use no medicine in an illness\nIncurred through no fault of your own.\nIt will pass of itself.",
+      "6": "Innocent action brings misfortune."
+    }
+  },
+  {
+    "hex": 26,
+    "binary": 100111,
+    "chinese": "大畜",
+    "pinyin": "dàchù",
+    "english": "Great Accumulation",
+    "judgment": "元亨，利贞。其匪正有眚，不利有攸往。",
+    "judgment_en": "THE TAMING POWER OF THE GREAT.\nPerseverance furthers.\n\nNot eating at home brings good fortune.\nIt furthers one to cross the great water.",
+    "lines": {
+      "1": "无妄，往吉。",
+      "2": "不耕获，不灾畲，则利有攸往。",
+      "3": "无妄之灾，或系之牛，行人之得，邑人之灾。",
+      "4": "可贞，无咎。",
+      "5": "无妄之疾，勿药有喜。",
+      "6": "无妄，行有眚，无攸利。"
+    },
+    "lines_en": {
+      "1": "Danger is at hand. It furthers one to desist.",
+      "2": "The axletrees are taken from the wagon.",
+      "3": "A good horse that follows others.\nAwareness of danger,\nWith perseverance, furthers.\nPractice chariot driving and armed defense daily.\nIt furthers one to have somewhere to go.",
+      "4": "The headboard of a young bull.\nGreat good fortune.",
+      "5": "The tusk of a gelded boar.\nGood fortune.",
+      "6": "One attains the way of heaven."
+    }
+  },
+  {
+    "hex": 27,
+    "binary": 100001,
+    "chinese": "頤",
+    "pinyin": "yí",
+    "english": "Nourishing",
+    "judgment": "贞吉。观颐，自求口实。",
+    "judgment_en": "THE CORNERS OF THE MOUTH.\nPerseverance brings good fortune.\nPay heed to the providing of nourishment\nAnd to what a man seeks\n\nTo fill his own mouth with.\n\nIn bestowing care and nourishment, it is important that the right people should be taken care of and that we should attend to our own nourishment in the right way. If we wish to know what anyone is like, we have only to observe on whom he bestows his care and what sides of his own nature he cultivates and nourishes. Nature nourishes all creatures. The great man fosters and takes care of superior men, in order to take care of all men through them. Mencius says about this:",
+    "lines": {
+      "1": "舍尔灵龟，观我朵颐，凶。",
+      "2": "颠颐，拂经，于丘颐，征凶。",
+      "3": "拂颐，贞凶，十年勿用，无攸利。",
+      "4": "颠颐，吉，虎视眈眈，其欲逐逐，无咎。",
+      "5": "拂经，居贞吉，不可涉大川。",
+      "6": "由颐，厉吉，利涉大川。"
+    },
+    "lines_en": {
+      "1": "You let your magic tortoise go,\nAnd look at me with the corners of your mouth drooping.\nMisfortune.",
+      "2": "Turning to the summit for nourishment,\nDeviating from the path",
+      "3": "Turning away from nourishment.\nPerseverance brings misfortune.\nDo not act thus for ten years.",
+      "4": "Turning to the summit\nFor provision of nourishment\nBrings good fortune.",
+      "5": "Turning away from the path.",
+      "6": "The source of nourishment.\nAwareness of danger brings good fortune.\nIt furthers one to cross the great water."
+    }
+  },
+  {
+    "hex": 28,
+    "binary": "011110",
+    "chinese": "大過",
+    "pinyin": "dàguò",
+    "english": "Great Exceeding",
+    "judgment": "栋桡，利有攸往，亨。",
+    "judgment_en": "PREPONDERANCE OF THE GREAT.\n\nThe ridgepole sags to the breaking point.\nIt furthers one to have somewhere to go.\n\nSuccess.",
+    "lines": {
+      "1": "藉用白茅，无咎。",
+      "2": "枯杨生稊，老夫得其女妻，无不利。",
+      "3": "栋桡，凶。",
+      "4": "栋隆，吉；有它吝。",
+      "5": "枯杨生华，老妇得士夫，无咎无誉。",
+      "6": "过涉灭顶，凶，无咎。"
+    },
+    "lines_en": {
+      "1": "To spread white rushes underneath.",
+      "2": "A dry poplar sprouts at the root.\nAn older man takes a young wife.\nEverything furthers.",
+      "3": "The ridgepole sags to the breaking point.\nMisfortune.",
+      "4": "The ridgepole is braced. Good fortune.\nIf there are ulterior motives, it is humiliating.",
+      "5": "A withered poplar puts forth flowers.\nAn older woman takes a husband.",
+      "6": "One must go through the water.\nIt goes over one's head.\nMisfortune. No blame."
+    }
+  },
+  {
+    "hex": 29,
+    "binary": "010010",
+    "chinese": "坎",
+    "pinyin": "kǎn",
+    "english": "Darkness",
+    "judgment": "习坎，有孚，维心亨，行有尚。",
+    "judgment_en": "The Abysmal repeated.\nIf you are sincere, you have success in your heart,\nAnd whatever you do succeeds.",
+    "lines": {
+      "1": "习坎，入于坎窞，凶。",
+      "2": "坎有险，求小得。",
+      "3": "来之坎坎，险且枕，入于坎窞，勿用。",
+      "4": "樽酒簋贰，用缶，纳约自牖，终无咎。",
+      "5": "坎不盈，祗既平，无咎。",
+      "6": "系用徽纆，置于丛棘，三岁不得，凶。"
+    },
+    "lines_en": {
+      "1": "Repetition of the Abysmal.\nIn the abyss one falls into a pit.\nMisfortune.",
+      "2": "The abyss is dangerous.\nOne should strive to attain small things only.",
+      "3": "Forward and backward, abyss on abyss.\nIn danger like this, pause at first and wait,\nOtherwise you will fall into a pit in the abyss.\nDo not act this way.",
+      "4": "A jug of wine, a bowl of rice with it;\nEarthen vessels",
+      "5": "The abyss is not filled to overflowing,\nIt is filled only to the rim.",
+      "6": "Bound with cords and ropes,"
+    }
+  },
+  {
+    "hex": 30,
+    "binary": 101101,
+    "chinese": "離",
+    "pinyin": "lí",
+    "english": "Brightness",
+    "judgment": "利贞，亨。畜牝牛，吉。",
+    "judgment_en": "THE CLINGING. Perseverance furthers.\nIt brings success.\nCare of the cow brings good fortune.",
+    "lines": {
+      "1": "履错然，敬之无咎。",
+      "2": "黄离，元吉。",
+      "3": "日昃之离，不鼓缶而歌，则大耋之嗟，凶。",
+      "4": "突如其来如，焚如，死如，弃如。",
+      "5": "出涕沱若，戚嗟若，吉。",
+      "6": "王用出征，有嘉折首，获匪其丑，无咎。"
+    },
+    "lines_en": {
+      "1": "The footprints run crisscross.\nIf one is seriously intent, no blame.",
+      "2": "Yellow light. Supreme good fortune.",
+      "3": "In the light of the setting sun,\nMen either beat the pot and sing\nOr loudly bewail the approach of old age.\nMisfortune.",
+      "4": "Its coming is sudden;\nIt flames up, dies down, is thrown away.",
+      "5": "Tears in floods, sighing and lamenting.\nGood fortune.",
+      "6": "The king used him to march forth and chastise."
+    }
+  },
+  {
+    "hex": 31,
+    "binary": "011100",
+    "chinese": "咸",
+    "pinyin": "xián",
+    "english": "Mutual Influence",
+    "judgment": "亨，无咎，利贞，利有攸往。",
+    "judgment_en": "Influence. Success.\nPerseverance furthers.\n\nTo take a maiden to wife brings good fortune.",
+    "lines": {
+      "1": "浚恒，贞凶，无攸利。",
+      "2": "悔亡。",
+      "3": "不恒其德，或承之羞，贞吝。",
+      "4": "田无禽。",
+      "5": "恒其德，贞，妇人吉，夫子凶。",
+      "6": "振恒，凶。"
+    },
+    "lines_en": {
+      "1": "The influence shows itself in the big toe.",
+      "2": "The influence shows itself in the calves of the legs.\nMisfortune.",
+      "3": "The influence shows itself in the thighs.\nHolds to that which follows it.",
+      "4": "Perseverance brings good fortune.\nRemorse disappears.\nIf a man is agitated in mind,\nAnd his thoughts go hither and thither,\nOnly those friends\nOn whom he fixes his conscious thoughts\nWill follow.",
+      "5": "The influence shows itself in the back of the neck.",
+      "6": "The influence shows itself in the jaws, cheeks, and tongue."
+    }
+  },
+  {
+    "hex": 32,
+    "binary": "001110",
+    "chinese": "恆",
+    "pinyin": "héng",
+    "english": "Long Lasting",
+    "judgment": "咸，亨，利贞，取女吉。",
+    "judgment_en": "DURATION. Success. No blame.\nPerseverance furthers.\nIt furthers one to have somewhere to go.",
+    "lines": {
+      "1": "咸其拇。",
+      "2": "咸其腓，凶，居吉。",
+      "3": "咸其股，执其随，往吝。",
+      "4": "贞吉，悔亡，憧憧往来，朋从尔思。",
+      "5": "咸其脢，无悔。",
+      "6": "咸其辅颊舌。"
+    },
+    "lines_en": {
+      "1": "Seeking duration too hastily brings misfortune persistently.",
+      "2": "Remorse disappears.",
+      "3": "He who does not give duration to his character\nMeets with disgrace.\nPersistent humiliation.",
+      "4": "No game in the field.",
+      "5": "Giving duration to one's character through perseverance.",
+      "6": "Restlessness as an enduring condition brings misfortune."
+    }
+  },
+  {
+    "hex": 33,
+    "binary": 111100,
+    "chinese": "遯",
+    "pinyin": "dùn",
+    "english": "Retreat",
+    "judgment": "利贞。",
+    "judgment_en": "RETREAT. Success.\nIn what is small, perseverance furthers.",
+    "lines": {
+      "1": "壮于趾，征凶，有孚。",
+      "2": "贞吉。",
+      "3": "小人用壮，君子用罔，贞厉。羝羊触藩，羸其角。",
+      "4": "贞吉悔亡，藩决不羸，壮于大舆之輹。",
+      "5": "丧羊于易，无悔。",
+      "6": "羝羊触藩，不能退，不能遂，无攸利，艰则吉。"
+    },
+    "lines_en": {
+      "1": "At the tail in retreat. This is dangerous.\nOne must not wish to undertake anything.",
+      "2": "he holds him fast with yellow oxhide.",
+      "3": "A halted retreat\nIs nerve-wracking and dangerous.",
+      "4": "Voluntary retreat brings good fortune to the superior man\nAnd downfall to the inferior man.",
+      "5": "Friendly retreat. Perseverance brings good fortune.",
+      "6": "Cheerful retreat. Everything serves to further."
+    }
+  },
+  {
+    "hex": 34,
+    "binary": "001111",
+    "chinese": "大壯",
+    "pinyin": "dàzhuàng",
+    "english": "Great Strength",
+    "judgment": "亨，小利贞。",
+    "judgment_en": "THE POWER OF THE GREAT. Perseverance furthers.",
+    "lines": {
+      "1": "遯尾，厉，勿用有攸往。",
+      "2": "执之用黄牛之革，莫之胜说。",
+      "3": "系遯，有疾厉，畜臣妾吉。",
+      "4": "好遯，君子吉，小人否。",
+      "5": "嘉遯，贞吉。",
+      "6": "肥遯，无不利。"
+    },
+    "lines_en": {
+      "1": "Power in the toes.\nContinuing brings misfortune.",
+      "2": "Perseverance brings good fortune.",
+      "3": "The inferior man works through power.",
+      "4": "Perseverance brings good fortune.\nRemorse disappears.",
+      "5": "Loses the goat with ease.",
+      "6": "A goat butts against a hedge.\nIt cannot go backward, it cannot go forward."
+    }
+  },
+  {
+    "hex": 35,
+    "binary": 101000,
+    "chinese": "晉",
+    "pinyin": "jìn",
+    "english": "Proceeding Forward",
+    "judgment": "利艰贞。",
+    "judgment_en": "PROGRESS. The powerful prince\nIs honored with horses in large numbers.\nIn a single day he is granted audience three times.\n\nAs an example of progress, this pictures a time when a powerful feudal lord rallies the other lords around the sovereign and pledges fealty and peace. The sovereign rewards him richly and invites him to a closer intimacy.",
+    "lines": {
+      "1": "明夷于飞，垂其翼。君子于行，三日不食，有攸往，主人有言。",
+      "2": "明夷，夷于左股，用拯马壮，吉。",
+      "3": "明夷于南狩，得其大首，不可疾贞。",
+      "4": "入于左腹，获明夷之心，出于门庭。",
+      "5": "箕子之明夷，利贞。",
+      "6": "不明晦，初登于天，后入于地。"
+    },
+    "lines_en": {
+      "1": "Progressing, but turned back.\nPerseverance brings good fortune.\nIf one meets with no confidence, one should remain calm.",
+      "2": "Progressing, but in sorrow.\nPerseverance brings good fortune.",
+      "3": "All are in accord. Remorse disappears.",
+      "4": "Progress like a hamster.\nPerseverance brings danger.",
+      "5": "Remorse disappears.",
+      "6": "Making progress with the horns is permissible\nOnly for the purpose of punishing one's own city."
+    }
+  },
+  {
+    "hex": 36,
+    "binary": "000101",
+    "chinese": "明夷",
+    "pinyin": "míngyí",
+    "english": "Brilliance Injured",
+    "judgment": "康侯用锡马蕃庶，昼日三接。",
+    "judgment_en": "DARKENING OF THE LIGHT. In adversity\nIt furthers one to be persevering.",
+    "lines": {
+      "1": "晋如，摧如，贞吉。罔孚，裕无咎。",
+      "2": "晋如，愁如，贞吉。受兹介福，于其王母。",
+      "3": "众允，悔亡。",
+      "4": "晋如硕鼠，贞厉。",
+      "5": "悔亡，失得勿恤，往吉，无不利。",
+      "6": "晋其角，维用伐邑，厉吉无咎，贞吝。"
+    },
+    "lines_en": {
+      "1": "Darkening of the light during flight.\nHe lowers his wings.",
+      "2": "Darkening of the light injures him in the left thigh.\nHe gives aid with the strength of a horse.\nGood fortune.",
+      "3": "Darkening of the light during the hunt in the south.",
+      "4": "He penetrates the left side of the belly.\nOne gets at the very heart of the darkening of the light.",
+      "5": "Darkening of the light as with Prince Chi.\nPerseverance furthers.",
+      "6": "Not light but darkness.\nFirst he climbed up to heaven,"
+    }
+  },
+  {
+    "hex": 37,
+    "binary": 110101,
+    "chinese": "家人",
+    "pinyin": "jiārén",
+    "english": "Household",
+    "judgment": "小事吉。",
+    "judgment_en": "THE FAMILY. The perseverance of the woman furthers.",
+    "lines": {
+      "1": "悔亡，丧马勿逐，自复；见恶人无咎。",
+      "2": "遇主于巷，无咎。",
+      "3": "见舆曳，其牛掣，其人天且劓，无初有终。",
+      "4": "睽孤，遇元夫，交孚，厉无咎。",
+      "5": "悔亡，厥宗噬肤，往何咎。",
+      "6": "睽孤，见豕负涂，载鬼一车，先张之弧，后说之弧，匪寇婚媾，往遇雨则吉。"
+    },
+    "lines_en": {
+      "1": "Firm seclusion within the family.\nRemorse disappears.",
+      "2": "She should not follow her whims.",
+      "3": "When tempers flare up in the family,",
+      "4": "She is the treasure of the house.\nGreat good fortune.",
+      "5": "As a king he approaches his family.\nFear not.\nGood fortune.",
+      "6": "His work commands respect.'\nIn the end good fortune comes."
+    }
+  },
+  {
+    "hex": 38,
+    "binary": 101011,
+    "chinese": "睽",
+    "pinyin": "kuí",
+    "english": "Diversity",
+    "judgment": "利女贞。",
+    "judgment_en": "OPPOSITION. In small matters, good fortune.",
+    "lines": {
+      "1": "闲有家，悔亡。",
+      "2": "无攸遂，在中馈，贞吉。",
+      "3": "家人嗃嗃，悔厉吉；妇子嘻嘻，终吝。",
+      "4": "富家，大吉。",
+      "5": "王假有家，勿恤，往吉。",
+      "6": "有孚威如，终吉。"
+    },
+    "lines_en": {
+      "1": "Remorse disappears.\nIf you lose your horse, do not run after it;\nIt will come back of its own accord.\nWhen you see evil people,\nGuard yourself against mistakes.",
+      "2": "One meets his lord in a narrow street.",
+      "3": "One sees the wagon dragged back,",
+      "4": "Isolated through opposition,\nOne meets a like-minded man\nWith whom one can associate in good faith.\nDespite the danger, no blame.",
+      "5": "Remorse disappears.",
+      "6": "Isolated through opposition,\nOne sees one's companion as a pig covered with dirt,\nAs a wagon full of devils.\nFirst one draws a bow against him,"
+    }
+  },
+  {
+    "hex": 39,
+    "binary": "010100",
+    "chinese": "蹇",
+    "pinyin": "jiǎn",
+    "english": "Hardship",
+    "judgment": "利西南，无所往，其来复吉。有攸往，夙吉。",
+    "judgment_en": "OBSTRUCTION. The southwest furthers.\n\nThe northeast does not further.\nIt furthers one to see the great man.\nPerseverance brings good fortune.",
+    "lines": {
+      "1": "无咎。",
+      "2": "田获三狐，得黄矢，贞吉。",
+      "3": "负且乘，致寇至，贞吝。",
+      "4": "解而拇，朋至斯孚。",
+      "5": "君子维有解，吉；有孚于小人。",
+      "6": "公用射隼于高墉之上，获之，无不利。"
+    },
+    "lines_en": {
+      "1": "Going leads to obstructions,\nComing meets with praise.",
+      "2": "The King's servant is beset by obstruction upon obstruction,\nBut it is not his own fault.",
+      "3": "Going leads to obstructions;\nHence he comes back.",
+      "4": "Going leads to obstructions,\nComing leads to union.",
+      "5": "In the midst of the greatest obstructions,\nFriends come.",
+      "6": "Going leads to obstructions,\nComing leads to great good fortune.\nIt furthers one to see the great man."
+    }
+  },
+  {
+    "hex": 40,
+    "binary": "001010",
+    "chinese": "解",
+    "pinyin": "xiè",
+    "english": "Relief",
+    "judgment": "利西南，不利东北；利见大人，贞吉。",
+    "judgment_en": "DELIVERANCE. The southwest furthers.\nIf there is no longer anything where one has to go,\nReturn brings good fortune.\nIf there is still something where one has to go,\nHastening brings good fortune.",
+    "lines": {
+      "1": "往蹇，来誉。",
+      "2": "王臣蹇蹇，匪躬之故。",
+      "3": "往蹇来反。",
+      "4": "往蹇来连。",
+      "5": "大蹇朋来。",
+      "6": "往蹇来硕，吉；利见大人。"
+    },
+    "lines_en": {
+      "1": "Without blame.",
+      "2": "One kills three foxes in the field\nAnd receives a yellow arrow.\nPerseverance brings good fortune.",
+      "3": "If a man carries a burden on his back\nAnd nonetheless rides in a carriage,\nHe thereby encourages robbers to draw near.\nPerseverance leads to humiliation.",
+      "4": "Deliver yourself from your great toe.",
+      "5": "If only the superior man can deliver himself,\nIt brings good fortune.",
+      "6": "The prince shoots at a hawk on a high wall.\nHe kills it. Everything serves to further."
+    }
+  },
+  {
+    "hex": 41,
+    "binary": 100011,
+    "chinese": "損",
+    "pinyin": "sǔn",
+    "english": "Decreasing",
+    "judgment": "利有攸往，利涉大川。",
+    "judgment_en": "DECREASE combined with sincerity\nBrings about supreme good fortune\nWithout blame.\nOne may be persevering in this.\nIt furthers one to undertake something.\nHow is this to be carried out?\nOne may use two small bowls for the sacrifice.",
+    "lines": {
+      "1": "利用为大作，元吉，无咎。",
+      "2": "或益之，十朋之龟弗克违，永贞吉。王用享于帝，吉。",
+      "3": "益之用凶事，无咎。有孚中行，告公用圭。",
+      "4": "中行，告公从。利用为依迁国。",
+      "5": "有孚惠心，勿问元吉。有孚惠我德。",
+      "6": "莫益之，或击之，立心勿恒，凶。"
+    },
+    "lines_en": {
+      "1": "Going quickly when one's tasks are finished\nIs without blame.\nBut one must reflect on how much one may decrease others.",
+      "2": "Perseverance furthers.",
+      "3": "When three people journey together,",
+      "4": "If a man deceases his faults,\nIt makes the other hasten to come and rejoice.",
+      "5": "Someone does indeed increase him.",
+      "6": "If one is increased without depriving other,"
+    }
+  },
+  {
+    "hex": 42,
+    "binary": 110001,
+    "chinese": "益",
+    "pinyin": "yì",
+    "english": "Increasing",
+    "judgment": "损：有孚，元吉，无咎，可贞，利有攸往。曷之用，二簋可用享。",
+    "judgment_en": "INCREASE. It furthers one\n\nTo undertake something.\nIt furthers one to cross the great water.",
+    "lines": {
+      "1": "巳事遄往，无咎，酌损之。",
+      "2": "利贞，征凶，弗损，益之。",
+      "3": "三人行，则损一人；一人行，则得其友。",
+      "4": "损其疾，使遄有喜，无咎。",
+      "5": "或益之，十朋之龟弗克违，元吉。",
+      "6": "弗损益之，无咎，贞吉，有攸往，得臣无家。"
+    },
+    "lines_en": {
+      "1": "It furthers one to accomplish great deeds.",
+      "2": "Someone does indeed increase him;",
+      "3": "One is enriched through unfortunate events.",
+      "4": "If you walk in the middle\nAnd report the prince,\nHe will follow.\nIt furthers one to be used\nIn the removal of the capital.",
+      "5": "If in truth you have a kind heart, ask not.",
+      "6": "He brings increase to no one.\nIndeed, someone even strikes him.\nHe does not keep his heart constantly steady.\nMisfortune."
+    }
+  },
+  {
+    "hex": 43,
+    "binary": "011111",
+    "chinese": "夬",
+    "pinyin": "guài",
+    "english": "Eliminating",
+    "judgment": "女壮，勿用取女。",
+    "judgment_en": "BREAK-THROUGH. One must resolutely make the matter known\nAt the court of the king.\nIt must be announced truthfully. Danger.\nIt is necessary to notify one's own city.\nIt does not further to resort to arms.\nIt furthers one to undertake something.",
+    "lines": {
+      "1": "系于金柅，贞吉，有攸往，见凶，羸豕孚蹢躅。",
+      "2": "包有鱼，无咎，不利宾。",
+      "3": "臀无肤，其行次且，厉，无大咎。",
+      "4": "包无鱼，起凶。",
+      "5": "以杞包瓜，含章，有陨自天。",
+      "6": "姤其角，吝，无咎。"
+    },
+    "lines_en": {
+      "1": "Mighty in the forward-striding toes.\nWhen one goes and is not equal to the task,\nOne makes a mistake.",
+      "2": "A cry of alarm. Arms at evening and at night.\nFear nothing.",
+      "3": "To be powerful in the cheekbones\nBrings misfortune.",
+      "4": "There is no skin on his thighs,\nAnd walking comes hard.\nIf a man were to let himself be led like a sheep,\nRemorse would disappear.\nBut if these words are heard",
+      "5": "In dealing with weeds,\nFirm resolution is necessary.\nWalking in the middle\nRemains free of blame.",
+      "6": "No cry.\nIn the end misfortune comes."
+    }
+  },
+  {
+    "hex": 44,
+    "binary": 111110,
+    "chinese": "姤",
+    "pinyin": "gòu",
+    "english": "Encountering",
+    "judgment": "扬于王庭，孚号，有厉，告自邑，不利即戎，利有攸往。",
+    "judgment_en": "COMING TO MEET. The maiden is powerful.\nOne should not marry such a maiden.",
+    "lines": {
+      "1": "壮于前趾，往不胜为咎。",
+      "2": "惕号，莫夜有戎，勿恤。",
+      "3": "壮于頄，有凶。君子夬夬，独行，遇雨，若濡，有愠，无咎。",
+      "4": "臀无肤，其行次且。牵羊悔亡，闻言不信。",
+      "5": "苋陆夬夬，中行无咎。",
+      "6": "无号，终有凶。"
+    },
+    "lines_en": {
+      "1": "It must be checked with a brake of bronze.\nPerseverance brings good fortune.\nIf one lets it take its course, one experiences misfortune.\nEven a lean pig has it in him to rage around.",
+      "2": "There is a fish in the tank. No blame.\nDoes not further guests.",
+      "3": "And walking comes hard.\nIf one is mindful of the danger,",
+      "4": "No fish in the tank.",
+      "5": "A melon covered with willow leaves.\nHidden lines.",
+      "6": "He comes to meet with his horns.\nHumiliation. No blame."
+    }
+  },
+  {
+    "hex": 45,
+    "binary": "011000",
+    "chinese": "萃",
+    "pinyin": "cuì",
+    "english": "Bringing Together",
+    "judgment": "元亨，用见大人，勿恤，南征吉。",
+    "judgment_en": "GATHERING TOGETHER. Success.\n\nThe king approaches his temple.\nIt furthers one to see the great man.\n\nThis brings success. Perseverance furthers.\n\nTo bring great offerings creates good fortune.\nIt furthers one to undertake something.",
+    "lines": {
+      "1": "允升，大吉。",
+      "2": "孚乃利用禴，无咎。",
+      "3": "升虚邑。",
+      "4": "王用亨于岐山，吉无咎。",
+      "5": "贞吉，升阶。",
+      "6": "冥升，利于不息之贞。"
+    },
+    "lines_en": {
+      "1": "If you are sincere, but not to the end,",
+      "2": "Letting oneself be drawn\nBrings good fortune and remains blameless.\nIf one is sincere,\nIt furthers one to bring even a small offering.",
+      "3": "Gathering together amid sighs.",
+      "4": "Great good fortune. No blame.",
+      "5": "If in gathering together one has position,",
+      "6": "Lamenting and sighing, floods of tears."
+    }
+  },
+  {
+    "hex": 46,
+    "binary": "000110",
+    "chinese": "升",
+    "pinyin": "shēng",
+    "english": "Growing Upward",
+    "judgment": "亨。王假有庙，利见大人，亨，利贞。用大牲吉，利有攸往。",
+    "judgment_en": "PUSHING UPWARD has supreme success.\nOne must see the great man.\nFear not.\nDeparture toward the south\nBrings good fortune.",
+    "lines": {
+      "1": "有孚不终，乃乱乃萃，若号一握为笑，勿恤，往无咎。",
+      "2": "引吉，无咎，孚乃利用禴。",
+      "3": "萃如，嗟如，无攸利，往无咎，小吝。",
+      "4": "大吉，无咎。",
+      "5": "萃有位，无咎。匪孚，元永贞，悔亡。",
+      "6": "赍咨涕洟，无咎。"
+    },
+    "lines_en": {
+      "1": "Pushing upward that meets with confidence\nBrings great good fortune.",
+      "2": "If one is sincere,\nIt furthers one to bring even a small offering.",
+      "3": "One pushes upward into an empty city.",
+      "4": "The king offers him Mount Ch'i.\nGood fortune. No blame.",
+      "5": "Perseverance brings good fortune.\nOne pushes upward by steps.",
+      "6": "Pushing upward in darkness.\nIt furthers one"
+    }
+  },
+  {
+    "hex": 47,
+    "binary": "011010",
+    "chinese": "困",
+    "pinyin": "kùn",
+    "english": "Exhausting",
+    "judgment": "改邑不改井，无丧无得，往来井井。汔至，亦未繘井，羸其瓶，凶。",
+    "judgment_en": "OPPRESSION. Success. Perseverance.\n\nThe great man brings about good fortune.\n\nNo blame.\nWhen one has something to say,\nIt is not believed.",
+    "lines": {
+      "1": "井泥不食，旧井无禽。",
+      "2": "井谷射鲋，瓮敝漏。",
+      "3": "井渫不食，为我心恻，可用汲，王明，并受其福。",
+      "4": "井甃，无咎。",
+      "5": "井冽，寒泉食。",
+      "6": "井收勿幕，有孚元吉。"
+    },
+    "lines_en": {
+      "1": "One sits oppressed under a bare tree\nAnd strays into a gloomy valley.\nFor three years one sees nothing.",
+      "2": "One is oppressed while at meat and drink.",
+      "3": "A man permits himself to be oppressed by stone,\nAnd leans on thorns and thistles.\nHe enters the house and does not see his wife.\nMisfortune.",
+      "4": "He comes very quietly, oppressed in a golden carriage.\nHumiliation, but the end is reached.",
+      "5": "His nose and feet are cut off.\nOppression at the hands of the man with the purple knee bands.\nJoy comes softly.\nIt furthers one to make offerings and libations.",
+      "6": "He is oppressed by creeping vines.\nHe moves uncertainly and says, \"Movement brings remorse.\"\nIf one feels remorse over this and makes a start,\nGood fortune comes."
+    }
+  },
+  {
+    "hex": 48,
+    "binary": "010110",
+    "chinese": "井",
+    "pinyin": "jǐng",
+    "english": "Replenishing",
+    "judgment": "亨，贞，大人吉，无咎，有言不信。",
+    "judgment_en": "THE WELL. The town may be changed,\nBut the well cannot be changed.\nIt neither decreases nor increases.\n\nThey come and go and draw from the well.\nIf one gets down almost to the water\nAnd the rope does not go all the way,\nOr the jug breaks, it brings misfortune.",
+    "lines": {
+      "1": "臀困于株木，入于幽谷，三岁不觌。",
+      "2": "困于酒食，朱绂方来，利用享祀，征凶，无咎。",
+      "3": "困于石，据于蒺蔾，入于其宫，不见其妻，凶。",
+      "4": "来徐徐，困于金车，吝，有终。",
+      "5": "劓刖，困于赤绂，乃徐有说，利用祭祀。",
+      "6": "困于葛藟，于臲卼，曰动悔。有悔，征吉。"
+    },
+    "lines_en": {
+      "1": "One does not drink the mud of the well.",
+      "2": "At the well hole one shoots fishes.",
+      "3": "The well is cleaned, but no one drinks from it.",
+      "4": "The well is being lined. No blame.",
+      "5": "In the well there is a clear, cold spring\nFrom which one can drink.",
+      "6": "One draws from the well\nWithout hindrance.\nIt is dependable."
+    }
+  },
+  {
+    "hex": 49,
+    "binary": "011101",
+    "chinese": "革",
+    "pinyin": "gé",
+    "english": "Abolishing The Old",
+    "judgment": "元吉，亨。",
+    "judgment_en": "REVOLUTION. On your own day\nYou are believed.\n\nSupreme success,\nFurthering through perseverance.\nRemorse disappears.",
+    "lines": {
+      "1": "鼎颠趾，利出否，得妾以其子，无咎。",
+      "2": "鼎有实，我仇有疾，不我能即，吉。",
+      "3": "鼎耳革，其行塞，雉膏不食，方雨亏悔，终吉。",
+      "4": "鼎折足，覆公餗，其形渥，凶。",
+      "5": "鼎黄耳，金铉，利贞。",
+      "6": "鼎玉铉，大吉，无不利。"
+    },
+    "lines_en": {
+      "1": "Wrapped in the hide of a yellow cow.",
+      "2": "When one's own day comes, one may create revolution.",
+      "3": "Starting brings misfortune.\nPerseverance brings danger.\nWhen talk of revolution has gone the rounds three times,\nOne may commit himself,\nAnd men will believe him.",
+      "4": "Remorse disappears. Men believe him.\nChanging the form of government brings good fortune.",
+      "5": "The great man changes like a tiger.\nEven before he questions the oracle\nHe is believed.",
+      "6": "The superior man changes like a panther."
+    }
+  },
+  {
+    "hex": 50,
+    "binary": 101110,
+    "chinese": "鼎",
+    "pinyin": "dǐng",
+    "english": "Establishing The New",
+    "judgment": "巳日乃孚，元亨利贞，悔亡。",
+    "judgment_en": "THE CALDRON. Supreme good fortune.\n\nSuccess.",
+    "lines": {
+      "1": "巩用黄牛之革。",
+      "2": "巳日乃革之，征吉，无咎。",
+      "3": "征凶，贞厉，革言三就，有孚。",
+      "4": "悔亡，有孚改命，吉。",
+      "5": "大人虎变，未占有孚。",
+      "6": "君子豹变，小人革面，征凶，居贞吉。"
+    },
+    "lines_en": {
+      "1": "A ting with legs upturned.\nFurthers removal of stagnating stuff.\nOne takes a concubine for the sake of her son.",
+      "2": "There is food in the ting.\nMy comrades are envious,\nBut they cannot harm me.\nGood fortune.",
+      "3": "The handle of the ting is altered.\nOne is impeded in his way of life.",
+      "4": "The legs of the ting are broken.",
+      "5": "The ting has yellow handles, golden carrying rings.\nPerseverance furthers.",
+      "6": "The ting has rings of jade.\nGreat good fortune."
+    }
+  },
+  {
+    "hex": 51,
+    "binary": "001001",
+    "chinese": "震",
+    "pinyin": "zhèn",
+    "english": "Taking Action",
+    "judgment": "艮其背，不获其身，行其庭，不见其人，无咎。",
+    "judgment_en": "SHOCK brings success.\n\nShock comes-oh, oh!\nLaughing words -ha, ha!\n\nThe shock terrifies for a hundred miles,\nAnd he does not let fall the sacrificial spoon and chalice.",
+    "lines": {
+      "1": "艮其趾，无咎，利永贞。",
+      "2": "艮其腓，不拯其随，其心不快。",
+      "3": "艮其限，列其夤，厉薰心。",
+      "4": "艮其身，无咎。",
+      "5": "艮其辅，言有序，悔亡。",
+      "6": "敦艮，吉。"
+    },
+    "lines_en": {
+      "1": "Shock comes-oh, oh!",
+      "2": "Shock comes bringing danger.\nA hundred thousand times\nYou lose your treasures\nAnd must climb the nine hills.\nDo not go in pursuit of them.\nAfter seven days you will get them back again.",
+      "3": "Shock comes and makes one distraught.\nIf shock spurs to action\nOne remains free of misfortune.",
+      "4": "Shock is mired.",
+      "5": "Shock goes hither and thither.\nDanger.\nHowever, nothing at all is lost.\nYet there are things to be done.",
+      "6": "Shock brings ruin and terrified gazing around.\nGoing ahead brings misfortune.\nIf it has not yet touched one's own body\nBut has reached one's neighbor first,"
+    }
+  },
+  {
+    "hex": 52,
+    "binary": 100100,
+    "chinese": "艮",
+    "pinyin": "gèn",
+    "english": "Keeping Still",
+    "judgment": "亨。震来虩虩，笑言哑哑。震惊百里，不丧匕鬯。",
+    "judgment_en": "KEEPING STILL. Keeping his back still\n\nSo that he no longer feels his body.\nHe goes into his courtyard\nAnd does not see his people.\n\nNo blame.",
+    "lines": {
+      "1": "震来虩虩，后笑言哑哑，吉",
+      "2": "震来厉，亿丧贝，跻于九陵，勿逐，七日得。",
+      "3": "震苏苏，震行无眚。",
+      "4": "震遂泥。",
+      "5": "震往来厉，亿无丧，有事。",
+      "6": "震索索，视矍矍，征凶。震不于其躬，于其邻，无咎。婚媾有言。"
+    },
+    "lines_en": {
+      "1": "Keeping his toes still.",
+      "2": "Keeping his calves still.\nHe cannot rescue him whom he follows.\nHis heart is not glad.",
+      "3": "Keeping his hips still.\nMaking his sacrum stiff.\nDangerous. The heart suffocates.",
+      "4": "Keeping his trunk still.",
+      "5": "Keeping his jaws still.",
+      "6": "Noblehearted keeping still.\nGood fortune."
+    }
+  },
+  {
+    "hex": 53,
+    "binary": 110100,
+    "chinese": "漸",
+    "pinyin": "jiàn",
+    "english": "Developing Gradually",
+    "judgment": "征凶，无攸利。",
+    "judgment_en": "DEVELOPMENT. The maiden\nIs given in marriage.\nGood fortune.\nPerseverance furthers.",
+    "lines": {
+      "1": "归妹以娣，跛能履，征吉。",
+      "2": "眇能视，利幽人之贞。",
+      "3": "归妹以须，反归以娣。",
+      "4": "归妹愆期，迟归有时。",
+      "5": "帝乙归妹，其君之袂，不如其娣之袂良，月几望，吉。",
+      "6": "女承筐无实，士刲羊无血，无攸利。"
+    },
+    "lines_en": {
+      "1": "The wild goose gradually draws near the shore.",
+      "2": "The wild goose gradually draws near the cliff.\nEating and drinking in peace and concord.\nGood fortune.",
+      "3": "The wild goose gradually draws near the plateau.",
+      "4": "The wild goose goes gradually draws near the tree.\nPerhaps it will find a flat branch. No blame.",
+      "5": "The wild goose gradually draws near the summit.\nFor three years the woman has no child.\nIn the end nothing can hinder her.\nGood fortune.",
+      "6": "The wild goose gradually draws near the clouds heights.\nIts feathers can be used for the sacred dance.\nGood fortune."
+    }
+  },
+  {
+    "hex": 54,
+    "binary": "001011",
+    "chinese": "歸妹",
+    "pinyin": "guīmèi",
+    "english": "Marrying Maiden",
+    "judgment": "女归吉，利贞。",
+    "judgment_en": "THE MARRYING MAIDEN.\nUndertakings bring misfortune.\n\nNothing that would further.",
+    "lines": {
+      "1": "鸿渐于干，小子厉，有言，无咎。",
+      "2": "鸿渐于磐，饮食衎衎，吉。",
+      "3": "鸿渐于陆，夫征不复，妇孕不育，凶；利御寇。",
+      "4": "鸿渐于木，或得其桷，无咎。",
+      "5": "鸿渐于陵，妇三岁不孕，终莫之胜，吉。",
+      "6": "鸿渐于陆，其羽可用为仪，吉。"
+    },
+    "lines_en": {
+      "1": "The marrying maiden as a concubine.\nA lame man who is able to tread.\nUndertakings bring good fortune.",
+      "2": "A one-eyed man who is able to see.",
+      "3": "The marrying maiden as a slave.",
+      "4": "The marrying maiden draws out the allotted time.\nA late marriage comes in due course.",
+      "5": "The sovereign I gave his daughter in marriage.",
+      "6": "The woman holds the basket, but there are no fruits in it."
+    }
+  },
+  {
+    "hex": 55,
+    "binary": "001101",
+    "chinese": "豐",
+    "pinyin": "fēng",
+    "english": "Abundance",
+    "judgment": "小亨，旅贞吉。",
+    "judgment_en": "ABUNDANCE has success.\n\nThe king attains abundance.\nBe not sad.\nBe like the sun at midday.",
+    "lines": {
+      "1": "旅琐琐，斯其所取灾。",
+      "2": "旅即次，怀其资，得童仆贞。",
+      "3": "旅焚其次，丧其童仆，贞厉。",
+      "4": "旅于处，得其资斧，我心不快。",
+      "5": "射雉一矢亡，终以誉命。",
+      "6": "鸟焚其巢，旅人先笑后号啕。丧牛于易，凶。"
+    },
+    "lines_en": {
+      "1": "When a man meets his destined ruler,",
+      "2": "The curtain is of such fullness",
+      "3": "The underbrush is of such abundance",
+      "4": "The curtain is of such fullness",
+      "5": "Lines are coming,\nBlessing and fame draw near.\nGood fortune.",
+      "6": "His house is in a state of abundance.\nHe screens off his family.\nHe peers through the gate\nAnd no longer perceives anyone.\nFor three years he sees nothing.\nMisfortune."
+    }
+  },
+  {
+    "hex": 56,
+    "binary": 101100,
+    "chinese": "旅",
+    "pinyin": "lǚ",
+    "english": "Travelling",
+    "judgment": "亨，王假之，勿忧，宜日中。",
+    "judgment_en": "The Wanderer. Success through smallness.\nPerseverance brings good fortune to the wanderer.\n\nWHEN A man is a wanderer and stranger, he should not be gruff nor overbearing. He has no large circle of acquaintances, therefore he should not give himself airs. He must be cautious and reserved; in this way he protects himself from evil. If he is obliging toward others, he wins success.",
+    "lines": {
+      "1": "遇其配主，虽旬无咎，往有尚。",
+      "2": "丰其蔀，日中见斗，往得疑疾，有孚发若，吉。",
+      "3": "丰其沛，日中见沬，折其右肱，无咎。",
+      "4": "丰其蔀，日中见斗，遇其夷主，吉。",
+      "5": "来章，有庆誉，吉。",
+      "6": "丰其屋，蔀其家，闚其户，阒其无人，三岁不觌，凶。"
+    },
+    "lines_en": {
+      "1": "If the wanderer busies himself with trivial things,\nHe draws down misfortune upon himself.",
+      "2": "The wanderer comes to an inn.\nHe has his property with him.\nHe wins the steadfastness of a young servant.",
+      "3": "The wanderer's inn burns down.\nHe loses the steadfastness of his young servant.\nDanger.",
+      "4": "The wanderer rests in a shelter.\nHe obtains his property and an ax.\nMy heart is not glad.",
+      "5": "He shoots a pheasant.\nIt drops with the first arrow.\nIn the end this brings both praise and office.",
+      "6": "The bird's nest burns up."
+    }
+  },
+  {
+    "hex": 57,
+    "binary": 110110,
+    "chinese": "巽",
+    "pinyin": "xùn",
+    "english": "Proceeding Humbly",
+    "judgment": "亨，利贞。",
+    "judgment_en": "THE GENTLE. Success through what is small.\nIt furthers one to have somewhere to go.\nIt furthers one to see the great man.",
+    "lines": {
+      "1": "和兑，吉。",
+      "2": "孚兑，吉，悔亡。",
+      "3": "来兑，凶。",
+      "4": "商兑，未宁，介疾有喜。",
+      "5": "孚于剥，有厉。",
+      "6": "引兑。"
+    },
+    "lines_en": {
+      "1": "In advancing and in retreating,",
+      "2": "Penetration under the bed.\nPriests and magicians are used in great number.\nGood fortune. No blame.",
+      "3": "Repeated penetration. Humiliation.",
+      "4": "Remorse vanishes.\nDuring the hunt",
+      "5": "Perseverance brings good fortune.\nRemorse vanishes.",
+      "6": "Penetration under the bed.\nHe loses his property and his ax.\nPerseverance brings misfortune."
+    }
+  },
+  {
+    "hex": 58,
+    "binary": "011011",
+    "chinese": "兌",
+    "pinyin": "duì",
+    "english": "Joyful",
+    "judgment": "小亨，利攸往，利见大人。",
+    "judgment_en": "THE JOYOUS. Success.\nPerseverance is favorable.",
+    "lines": {
+      "1": "进退，利武人之贞。",
+      "2": "巽在床下，用史巫纷若，吉，无咎。",
+      "3": "频巽，吝。",
+      "4": "悔亡，田获三品。",
+      "5": "贞吉悔亡，无不利。无初有终，先庚三日，后庚三日，吉。",
+      "6": "巽在床下，丧其资斧，贞凶。"
+    },
+    "lines_en": {
+      "1": "Contented joyousness. Good fortune.",
+      "2": "Sincere joyousness. Good fortune.\nRemorse disappears.",
+      "3": "Coming joyousness. Misfortune.",
+      "4": "Joyousness that is weighed is not at peace.\nAfter ridding himself of mistakes a man has joy.",
+      "5": "Sincerity toward disintegrating influences is dangerous.",
+      "6": "Seductive joyousness."
+    }
+  },
+  {
+    "hex": 59,
+    "binary": 110010,
+    "chinese": "渙",
+    "pinyin": "huàn",
+    "english": "Dispersing",
+    "judgment": "亨。苦节，不可贞。",
+    "judgment_en": "DISPERSION. Success.\n\nThe king approaches his temple.\nIt furthers one to cross the great water.\nPerseverance furthers.\n\nThe text of this hexagram resembles that of Ts'ui, GATHERING TOGETHER",
+    "lines": {
+      "1": "不出户庭，无咎。",
+      "2": "不出门庭，凶。",
+      "3": "不节若，则嗟若，无咎。",
+      "4": "安节，亨。",
+      "5": "甘节，吉；往有尚。",
+      "6": "苦节，贞凶，悔亡。"
+    },
+    "lines_en": {
+      "1": "He brings help with the strength of a horse.\nGood fortune.",
+      "2": "At the dissolution\nHe hurries to that which supports him.\nRemorse disappears.",
+      "3": "He dissolves his self. No remorse.",
+      "4": "He dissolves his bond with his group.",
+      "5": "His loud cries are as dissolving as sweat.\nDissolution! A king abides without blame.",
+      "6": "He dissolves his blood.\nDeparting, keeping at a distance, going out,\nIs without blame."
+    }
+  },
+  {
+    "hex": 60,
+    "binary": "010011",
+    "chinese": "節",
+    "pinyin": "jié",
+    "english": "Restricting",
+    "judgment": "亨。王假有庙，利涉大川，利贞。",
+    "judgment_en": "LIMITATION. Success.\nGalling limitation must not be persevered in.",
+    "lines": {
+      "1": "用拯马壮，吉。",
+      "2": "涣奔其机，悔亡。",
+      "3": "涣其躬，无悔。",
+      "4": "涣其群，元吉。涣有丘，匪夷所思。",
+      "5": "涣汗其大号，涣王居，无咎。",
+      "6": "涣其血，去逖出，无咎。"
+    },
+    "lines_en": {
+      "1": "Not going out of the door and the courtyard\nIs without blame.",
+      "2": "Not going out of the gate and the courtyard\nBrings misfortune.",
+      "3": "He who knows limitation\nWill have cause to lament.",
+      "4": "Contented limitation. Success.",
+      "5": "Sweet limitation brings good fortune.\nGoing brings esteem.",
+      "6": "Galling limitation.\nPerseverance brings misfortune.\nRemorse disappears."
+    }
+  },
+  {
+    "hex": 61,
+    "binary": 110011,
+    "chinese": "中孚",
+    "pinyin": "zhōngfú",
+    "english": "Innermost Sincerity",
+    "judgment": "豚鱼吉，利涉大川，利贞。",
+    "judgment_en": "INNER TRUTH. Pigs and fishes.\nGood fortune.\nIt furthers one to cross the great water.\nPerseverance furthers.",
+    "lines": {
+      "1": "虞吉，有它不燕。",
+      "2": "鸣鹤在阴，其子和之，我有好爵，吾与尔靡之。",
+      "3": "得敌，或鼓或罢，或泣或歌。",
+      "4": "月几望，马匹亡，无咎。",
+      "5": "有孚挛如，无咎。",
+      "6": "翰音登于天，贞凶。"
+    },
+    "lines_en": {
+      "1": "Being prepared brings good fortune.\nIf there are secret designs, it is disquieting.",
+      "2": "A crane calling in the shade.\nIts young answers it.\nI have a good goblet.\nI will share it with you.",
+      "3": "He finds a comrade.",
+      "4": "The moon nearly at the full.",
+      "5": "He possesses truth, which links together.",
+      "6": "Cockcrow penetrating to heaven.\nPerseverance brings misfortune."
+    }
+  },
+  {
+    "hex": 62,
+    "binary": "001100",
+    "chinese": "小過",
+    "pinyin": "xiǎoguò",
+    "english": "Little Exceeding",
+    "judgment": "亨，利贞，可小事，不可大事。飞鸟遗之音，不宜上，宜下，大吉。",
+    "judgment_en": "PREPONDERANCE OF THE SMALL. Success.\nPerseverance furthers.\n\nSmall things may be done; great things should not be done.\n\nThe flying bird brings the message:\nIt is not well to strive upward,\nIt is well to remain below.\nGreat good fortune.\n\nExceptional modesty and conscientiousness are sure to be rewarded with success; however, if a man is not to throw himself away, it is important that they should not become empty form and subservience but be combined always with a correct dignity in personal behavior. We must understand the demands of the time in order to find the necessary offset for its deficiencies and damages. In any event we must not count on great success, since the requisite strength is lacking. In this lies the importance of the message that one should not strive after lofty things but hold to lowly things. The structure of the hexagram gives rise to the idea that this message is brought by a bird. In Ta Kuo, PREPONDERANCE OF THE GREAT",
+    "lines": {
+      "1": "飞鸟以凶。",
+      "2": "过其祖，遇其妣；不及其君，遇其臣；无咎。",
+      "3": "弗过防之，从或戕之，凶。",
+      "4": "无咎，弗过遇之。往厉必戒，勿用永贞。",
+      "5": "密云不雨，自我西郊，公弋取彼在穴。",
+      "6": "弗遇过之，飞鸟离之，凶，是谓灾眚。"
+    },
+    "lines_en": {
+      "1": "The bird meets with misfortune through flying.",
+      "2": "She passes by her ancestor\nAnd meets her ancestress.\nHe does not reach his prince\nAnd meets the official.",
+      "3": "If one is not extremely careful,",
+      "4": "No blame. He meets him without passing by.\nGoing brings danger. One must be on guard.\nDo not act. Be constantly persevering.",
+      "5": "Dense clouds,",
+      "6": "He passes him by, not meeting him."
+    }
+  },
+  {
+    "hex": 63,
+    "binary": "010101",
+    "chinese": "既濟",
+    "pinyin": "jìjì",
+    "english": "Already Fulfilled",
+    "judgment": "亨，小狐汔济，濡其尾，无攸利。",
+    "judgment_en": "AFTER COMPLETION. Success in small matters.\nPerseverance furthers.\nAt the beginning good fortune.\nAt the end disorder.",
+    "lines": {
+      "1": "濡其尾，吝。",
+      "2": "曳其轮，贞吉。",
+      "3": "未济，征凶，利涉大川。",
+      "4": "贞吉，悔亡，震用伐鬼方，三年有赏于大国。",
+      "5": "贞吉，无悔，君子之光，有孚，吉。",
+      "6": "有孚于饮酒，无咎，濡其首，有孚失是。"
+    },
+    "lines_en": {
+      "1": "He breaks his wheels.\nHe gets his tail in the water.",
+      "2": "The woman loses the curtain of her carriage.\nDo not run after it;\nOn the seventh day you will get it.",
+      "3": "The Illustrious Ancestor\nDisciplines the Devil's Country.\nAfter three years he conquers it.\nInferior people must not be employed.",
+      "4": "The finest clothes turn to rags.\nBe careful all day long.",
+      "5": "The neighbor in the east who slaughters an ox\nDoes not attain as much real happiness\nAs the neighbor in the west\nWith his small offering.",
+      "6": "He gets his head in the water. Danger."
+    }
+  },
+  {
+    "hex": 64,
+    "binary": 101010,
+    "chinese": "未濟",
+    "pinyin": "wèijì",
+    "english": "Not Yet Fulfilled",
+    "judgment": "亨，小利贞，初吉终乱。",
+    "judgment_en": "BEFORE COMPLETION. Success.\nBut if the little fox, after nearly completing the crossing,\nGets his tail in the water,\n\nThere is nothing that would further.",
+    "lines": {
+      "1": "曳其轮，濡其尾，无咎。",
+      "2": "妇丧其茀，勿逐，七日得。",
+      "3": "高宗伐鬼方，三年克之，小人勿用。",
+      "4": "繻有衣袽，终日戒。",
+      "5": "东邻杀牛，不如西邻之禴祭，实受其福。",
+      "6": "濡其首，厉。"
+    },
+    "lines_en": {
+      "1": "He gets his tail in the water.\nHumiliating.",
+      "2": "He brakes his wheels.\nPerseverance brings good fortune.",
+      "3": "Before completion, attack brings misfortune.\nIt furthers one to cross the great water.",
+      "4": "Perseverance brings good fortune.\nRemorse disappears.",
+      "5": "Perseverance brings good fortune.",
+      "6": "There is drinking of wine\nIn genuine confidence. No blame.\nBut if one wets his head,\nHe loses it, in truth."
+    }
+  }
+]

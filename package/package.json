@@ -1,0 +1,46 @@
+{
+  "name": "iching-divination",
+  "version": "1.0.0",
+  "description": "易经占卜算法实现（铜钱法）",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.js",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "files": [
+    "dist",
+    "data"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "example": "tsx examples/basic.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "iching",
+    "yijing",
+    "易经",
+    "占卜",
+    "divination"
+  ],
+  "author": "liwenyi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wenyili/iching.git"
+  },
+  "homepage": "https://github.com/wenyili/iching#readme",
+  "bugs": "https://github.com/wenyili/iching/issues",
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  }
+}
